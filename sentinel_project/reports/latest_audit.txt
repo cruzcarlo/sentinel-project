@@ -1,0 +1,23 @@
+--- STARTING SYSTEM AUDIT ---
+Tue Apr 21 12:48:00 PST 2026
+
+[1] SYSTEM UPTIME:
+ 12:48:00 up 34 min,  1 user,  load average: 0.00, 0.02, 0.00
+
+[2] NETWORK INTERFACES (IPs):
+    inet 127.0.0.1/8 scope host lo
+    inet 10.255.255.254/32 brd 10.255.255.254 scope global lo
+    inet 172.20.3.136/20 brd 172.20.15.255 scope global eth0
+    inet 172.17.0.1/16 brd 172.17.255.255 scope global docker0
+
+[3] INTERNET CONNECTIVITY CHECK (Google):
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+
+[4] SECURITY: RECENT LOGIN ATTEMPTS:
+reboot   system boot  6.6.87.2-microso Tue Apr 21 12:12   still running
+reboot   system boot  6.6.87.2-microso Mon Apr 20 18:03 - 22:34  (04:31)
+reboot   system boot  6.6.87.2-microso Mon Apr 20 14:14 - 18:03  (03:48)
+reboot   system boot  6.6.87.2-microso Mon Apr 20 13:40 - 14:04  (00:24)
+reboot   system boot  6.6.87.2-microso Sun Apr 19 22:14 - 22:56  (00:41)
+
+wtmp begins Wed Feb 25 20:54:23 2026
